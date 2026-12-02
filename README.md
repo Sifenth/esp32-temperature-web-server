@@ -29,7 +29,7 @@ After that the code converts the voltage to °C and °F, averages 10 readings ev
 
 ![KiCad 3D view of the PCB](images/pcb-3d.png)
 
-*The KiCad 3D view of the board. It's through-hole and comes out at 35 × 24 mm.*
+*The KiCad 3D view of the board. It's through-hole and comes out at 35.04 × 23.87 mm.*
 
 ![Enclosure designed in Creo Parametric](images/enclosure.png)
 
@@ -37,7 +37,7 @@ After that the code converts the voltage to °C and °F, averages 10 readings ev
 
 ## What I learned
 
-On paper the gain was exactly 3.7, but once I measured the real resistors, their tolerance pushed it to about 3.74. A small difference, but it taught me to measure what I actually built instead of trusting the numbers on paper. That's why `GAIN` is a constant you set yourself in the code.
+On paper the gain was exactly 3.7, but once I measured the real resistors, their tolerance pushed it to about 3.72. A small difference, but it taught me to measure what I actually built instead of trusting the numbers on paper. That's why `GAIN` is a constant you set yourself in the code.
 
 The hardware taught me the rest. My first replacement sensor gave wrong readings because it wasn't genuine, and a proper one from Farnell fixed it. And pressing the board into my enclosure too hard cracked its display, which was a good lesson in designing around real tolerances, not just what fits on screen.
 
